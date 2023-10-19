@@ -52,6 +52,8 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 
 ### /api/user/logout
 
+Delete JWT cookies for the current user.
+
 ### /api/user/profile
 
-\tk
+Return information regarding the current user. Unemplemented.
