@@ -7,10 +7,10 @@ insert new class object into database
 
 **Methods**:  GET  
 **Variables**:  
->"name": the class name  
->"teacher": the teacher's email address  
->"start_time": class start time  
->"end_time": class end time
+>name: the class name  
+>teacher: the teacher's email address  
+>start_time: class start time  
+>end_time: class end time
 
 **Returns:**  
 >On Success: 
