@@ -15,11 +15,9 @@ insert new class object into database
 **Returns:**  
 
 ```json
-[
-    {
-
-    }
-]
+{
+    "class-added": true
+}
 ```
 
 >On Failure:
@@ -33,7 +31,7 @@ insert new class object into database
 
 
 ### /api/classes/get_class
-query classes by id, name, or teacher
+query classes by id, name, teacher, or all.
 
 **Methods**:  GET  
 **Variables**:  
