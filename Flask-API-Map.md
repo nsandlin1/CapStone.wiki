@@ -101,10 +101,14 @@ query ballots by id, election_title, classid, or all.
 ```json
 [
     {
-
+        "classid": 1,
+        "election_title": "Election 1",
+        "id": 1
     },
     {
-
+        "classid": 1,
+        "election_title": "Election 2",
+        "id": 2
     }
 ]
 ```
