@@ -69,8 +69,7 @@ Sign user up with given credentials
 {
     "signed-up": true
 }
-```
-
+```  
 >On Fail:
 
 ```json
