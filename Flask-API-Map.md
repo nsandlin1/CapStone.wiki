@@ -194,11 +194,11 @@ Returns the questions associated with a quiz.
         "choices": [
             {
                 "letter": "A",
-                "text": "A land of ecstasy."
+                "text": "Diane Rodham Clinton"
             },
             {
                 "letter": "B",
-                "text": "A land of torment."
+                "text": "Trumpy"
             },
             {
                 "letter": "C",
@@ -207,12 +207,12 @@ Returns the questions associated with a quiz.
         ],
         "question_id": 7,
         "question_type": "MC",
-        "text": "What is the great beyond?"
+        "text": "Who is the president?"
     },
     {
         "question_id": 8,
         "question_type": "TF",
-        "text": "I am you."
+        "text": "Pence is vice president."
     }
 ]
 ```
