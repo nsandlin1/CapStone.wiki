@@ -56,7 +56,7 @@ Variables:
 
 Returns:  
 >On success:  
-  ```
+>  ```
   {
       'login': True, 
       'user': {
