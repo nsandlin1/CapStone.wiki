@@ -72,8 +72,10 @@ Login user given valid credentials
     "password": "var: password"
 }
 ```  
-**Returns:**  
->On Success:  
+**Returns:**
+
+>On Success:
+
 ```json
 {
     "login": true, 
