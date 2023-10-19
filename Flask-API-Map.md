@@ -85,8 +85,7 @@ Sign user up with given credentials
 Login user given valid credentials
 
 
-**Methods**: POST
-
+**Methods**: POST  
 **Variables**:
 
 >data:
