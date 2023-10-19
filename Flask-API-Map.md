@@ -67,7 +67,7 @@ insert new ballot object into database
 
 **Methods**:  GET  
 **Variables**:  
->"classid": the class id  
+>"classid": the associated class id  
 >"electionName": the name of the election  
 >"selectedForms": the forms associated with the ballot  
 
@@ -89,6 +89,25 @@ insert new ballot object into database
 }
 ```
 ### /api/classes/get_ballot
+query ballots by id, election_title, classid, or all.
+
+**Methods**:  GET  
+**Variables**:  
+>"id": the id of the ballot
+>"election_title": the title of the ballot
+>"classid": the associated class id
+
+**Returns:**  
+```json
+[
+    {
+
+    },
+    {
+
+    }
+]
+```
 
 ### /api/classes/create_quiz
 
