@@ -59,7 +59,7 @@ Login user given valid credentials
 >On Success:  
 ```
 {
-    "login": bool, 
+    "login": True, 
     "user": {
         "email": email,
         "username": username,
@@ -70,7 +70,13 @@ Login user given valid credentials
     "access_token": access_token
 }
 ```
-
+>On Fail:  
+```
+    {
+    'login': False, 
+    'Error': 'Invalid Credentials'
+}
+```
 
 ### /api/user/logout
 Delete JWT cookies for the current user.
