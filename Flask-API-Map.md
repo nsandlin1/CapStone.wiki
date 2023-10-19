@@ -66,7 +66,7 @@ Sign user up with given credentials
 
 >On Success:
 
-```
+```json
 {
     "signed-up": true
 }
@@ -76,8 +76,8 @@ Sign user up with given credentials
 
 ```json
 {
-    'signed-up': false, 
-    'Error': 'Account with that Email Already Exists'
+    "signed-up": false, 
+    "Error": "Account with that Email Already Exists"
 }
 ```
 
