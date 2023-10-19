@@ -72,7 +72,7 @@ Login user given valid credentials
 ```  
 >On Fail:  
 ```
-    {
+{
     'login': False, 
     'Error': 'Invalid Credentials'
 }
