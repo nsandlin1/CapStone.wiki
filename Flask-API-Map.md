@@ -250,14 +250,14 @@ get a list of all quizzes created by a teacher
                 "classTitle": "AP Civics 1",
                 "selected": false
             },
-        {
-            "classId": 2,
-            "classTitle": "AP Civics 2",
-            "selected": true
-        }
-    ],
-    "quizId": 2,
-    "title": "Quiz 1"
+            {
+                "classId": 2,
+                "classTitle": "AP Civics 2",
+                "selected": true
+            }
+        ],
+        "quizId": 2,
+        "title": "Quiz 1"
     },
     {
         "listOfClasses": [
