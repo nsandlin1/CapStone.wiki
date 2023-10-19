@@ -86,7 +86,6 @@ Login user given valid credentials
 
 
 **Methods**: POST
-
 **Variables**:
 
 >data:
