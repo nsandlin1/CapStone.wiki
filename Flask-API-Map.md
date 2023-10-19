@@ -6,11 +6,11 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 insert new class object into database
 
 **Methods**:  GET  
-**Variables**:
->"name": the class name
->"teacher": the teacher's email address
->"start_time": class start time
->"end_time": class end time
+**Variables**:  
+>"name": the class name  
+>"teacher": the teacher's email address  
+>"start_time": class start time  
+>"end_time": class end time  
 
 ### /api/classes/get_class
 
