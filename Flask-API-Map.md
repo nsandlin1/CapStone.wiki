@@ -10,8 +10,20 @@ insert new class object into database
 >"name": the class name  
 >"teacher": the teacher's email address  
 >"start_time": class start time  
->"end_time": class end time  
+>"end_time": class end time
+
 **Returns:**  
+>On Success: 
+
+```json
+
+```
+
+>On Failure:
+
+```json
+
+```
 
 
 ### /api/classes/get_class
