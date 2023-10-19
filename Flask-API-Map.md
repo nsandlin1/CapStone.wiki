@@ -7,10 +7,10 @@ insert new class object into database
 
 **Methods**:  GET  
 **Variables**:  
->name: the class name  
->teacher: the teacher's email address  
->start_time: class start time  
->end_time: class end time
+>"name": the class name  
+>"teacher": the teacher's email address  
+>"start_time": class start time  
+>"end_time": class end time
 
 **Returns:**  
 >On Success: 
@@ -36,9 +36,9 @@ query classes by id, name, or teacher
 
 **Methods**:  GET  
 **Variables**:  
->id: the class id  
->name: the class name  
->teacher: the teacher of the class  
+>"id": the class id  
+>"name": the class name  
+>"teacher": the teacher of the class  
 
 ### /api/classes/create_ballot
 
@@ -86,7 +86,7 @@ Sign user up with given credentials
 **Methods**:  POST  
 **Variables**:
 
->data:  
+>"data":  
 ```json
 {
     "email": "var: email",
@@ -121,7 +121,7 @@ Login user given valid credentials
 **Methods**: POST  
 **Variables**:
 
->data:
+>"data":
 
 ```json
 {
