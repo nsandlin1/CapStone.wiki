@@ -93,9 +93,9 @@ query ballots by id, election_title, classid, or all.
 
 **Methods**:  GET  
 **Variables**:  
->"id": the id of the ballot
->"election_title": the title of the ballot
->"classid": the associated class id
+>"id": the id of the ballot  
+>"election_title": the title of the ballot  
+>"classid": the associated class id  
 
 **Returns:**  
 ```json
