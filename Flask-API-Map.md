@@ -56,8 +56,8 @@ Variables:
 
 Returns:  
 >On success:  
->  ```
-  {
+  ```
+  >{
       'login': True, 
       'user': {
           'email': stored_user.email,
