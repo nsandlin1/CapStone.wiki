@@ -64,11 +64,8 @@ Login user given valid credentials
 **Methods**: POST  
 **Variables**:  
 >data:  
-```
-{
-    "email": email
-    "password": password
-}
+```json
+{"email": email,"password": password}
 ```
 
 **Returns:**  
