@@ -114,7 +114,32 @@ query ballots by id, election_title, classid, or all.
 ```
 
 ### /api/classes/create_quiz
+insert new quiz object into database
 
+**Methods**:  GET  
+**Variables**:  
+>"title": the title of the quiz  
+>"questions": the quiz's questions  
+>"email": the email of the associated teacher  
+>"due_date": the due date for the quiz   
+
+**Returns:**  
+>On Success:
+
+```json
+{
+    "quiz_created": true
+}
+```
+
+>On Failure:
+
+```json
+{
+    "quiz_created": false, 
+    "Error": "insufficient variables"
+}
+```
 ### /api/classes/get_quiz
 
 ### /api/classes/get_student_quizzes
