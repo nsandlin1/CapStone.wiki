@@ -36,9 +36,9 @@ query classes by id, name, or teacher
 
 **Methods**:  GET  
 **Variables**:  
->id: the class id
->name: the class name
->teacher: the teacher of the class
+>id: the class id  
+>name: the class name  
+>teacher: the teacher of the class  
 
 ### /api/classes/create_ballot
 
