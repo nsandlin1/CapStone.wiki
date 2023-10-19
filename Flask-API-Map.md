@@ -61,7 +61,8 @@ Sign user up with given credentials
 ```
 
 ### /api/user/login
-Login user given valid credentials 
+Login user given valid credentials
+
 
 **Methods**: POST
 
