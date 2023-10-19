@@ -50,12 +50,24 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 
 ### /api/user/login
 Login user given valid credentials  
-Methods: POST
+Methods: POST  
 Variables: 
 >data: json string with username and password
 Returns:
 >On success:
->>
+>>```
+  {
+      'login': True, 
+      'user': {
+          'email': stored_user.email,
+          'username': stored_user.username,
+          'firstname': stored_user.first_name,
+          'lastname': stored_user.last_name,
+          'role': stored_user.role
+      },
+      'access_token': access_token
+  }
+  ```
 >On Failure
 >>```{'login': False, 'Error': 'Invalid Credentials'}```
 
