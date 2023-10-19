@@ -56,7 +56,7 @@ Variables:
 
 Returns:  
 >On success:  
->  ````
+  ```
   {
       'login': True, 
       'user': {
@@ -68,7 +68,7 @@ Returns:
       },
       'access_token': access_token
   }
-  ````
+  ```
 >On Failure:  
 >```{'login': False, 'Error': 'Invalid Credentials'}```
 
