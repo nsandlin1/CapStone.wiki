@@ -86,8 +86,10 @@ Login user given valid credentials
     },
     "access_token": "var: access token"
 }
-```  
->On Fail:  
+``` 
+
+>On Fail:
+
 ```json
 {
     "login": false, 
