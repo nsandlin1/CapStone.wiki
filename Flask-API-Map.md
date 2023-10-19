@@ -16,13 +16,18 @@ insert new class object into database
 >On Success: 
 
 ```json
-
+{
+    "class-added": true
+}
 ```
 
 >On Failure:
 
 ```json
-
+{
+    "class-added": false, 
+    "Error": "Class Already Exists"
+}
 ```
 
 
