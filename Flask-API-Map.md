@@ -151,7 +151,33 @@ Get quizzes available for student.
 **Variables**:  
 >"email": the email of the student  
 
-**Returns**:
+**Returns**:  
+>On Success:
+
+```json
+[
+    {
+        "due_date": null,
+        "grade": null,
+        "quizId": 1,
+        "title": "Quiz 1"
+    },
+    }
+        "due_date": null,
+        "grade": null,
+        "quizId": 2,
+        "title": "Quiz 2"
+    }
+]
+```
+
+>On Failure:
+
+```json
+{
+    "error": "No quizzes exist for class given"
+}
+```
 ### /api/classes/get_quiz_questions
 
 ### /api/classes/submit_quiz
