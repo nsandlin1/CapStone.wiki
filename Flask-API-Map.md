@@ -59,13 +59,13 @@ Login user given valid credentials
 >On Success:  
 ```json
 {
-    'login': True, 
+    'login': bool, 
     'user': {
-        'email': stored_user.email,
-        'username': stored_user.username,
-        'firstname': stored_user.first_name,
-        'lastname': stored_user.last_name,
-        'role': stored_user.role
+        'email': email,
+        'username': username,
+        'firstname': first_name,
+        'lastname': last_name,
+        'role': role
     },
     'access_token': access_token
 }
