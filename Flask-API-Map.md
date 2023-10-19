@@ -62,16 +62,20 @@ Sign user up with given credentials
 
 ### /api/user/login
 Login user given valid credentials 
-  
-**Methods**: POST  
-**Variables**:  
->data:  
+
+**Methods**: POST
+
+**Variables**:
+
+>data:
+
 ```json
 {
     "email": "var: email",
     "password": "var: password"
 }
-```  
+```
+
 **Returns:**
 
 >On Success:
