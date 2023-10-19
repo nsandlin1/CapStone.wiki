@@ -56,19 +56,19 @@ Variables:
 
 Returns:  
 >On success:  
-  ```
-  {
-      'login': True, 
-      'user': {
-          'email': email,
-          'username': username,
-          'firstname': first_name,
-          'lastname': last_name,
-          'role': role
-      },
-      'access_token': access_token
-  }
-  ```
+>>  ```
+>>  {
+>>      'login': True, 
+>>      'user': {
+>>          'email': email,
+>>          'username': username,
+>>          'firstname': first_name,
+>>          'lastname': last_name,
+>>          'role': role
+>>      },
+>>      'access_token': access_token
+>>  }
+>>  ```
 >On Failure:  
 >```{'login': False, 'Error': 'Invalid Credentials'}```
 
