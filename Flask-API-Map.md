@@ -13,7 +13,7 @@ insert new class object into database
 >"end_time": class end time  
 
 **Returns:**  
->On Failure:
+>On Success:
 
 ```json
 {
