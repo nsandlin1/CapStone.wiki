@@ -52,9 +52,11 @@ Sign user up with given credentials
 **Methods**:  POST  
 **Variables**:  
 >"data":  
-```
+```json
 {
-
+    "email": "var: email",
+    "password": "var: password",
+    "role": "var: role"
 }
 ```
 
@@ -66,8 +68,8 @@ Login user given valid credentials
 >data:  
 ```json
 {
-    "email": "the email",
-    "password": "the password"
+    "email": "var: email",
+    "password": "var: password"
 }
 ```
 
@@ -83,7 +85,7 @@ Login user given valid credentials
         "lastname": "var: last name",
         "role": "var: role"
     },
-    "access_token": "{var}: ${access token}"
+    "access_token": "var: access token"
 }
 ```  
 >On Fail:  
