@@ -71,8 +71,7 @@ Login user given valid credentials
     "email": "var: email",
     "password": "var: password"
 }
-```
-
+```  
 **Returns:**  
 >On Success:  
 ```json
