@@ -218,6 +218,20 @@ Returns the questions associated with a quiz.
 ```
 
 ### /api/classes/submit_quiz
+submit a quiz on behalf of student
+
+**Methods**: GET  
+**Variables**:  
+>"email": the student's email
+>"answers": the student's answers
+>"quizId": the student's answers to the quiz
+
+**Returns**:  
+```json
+{
+    "success": "quiz has been submitted"
+}
+```
 
 ### /api/classes/get_assigned_quizzes
 
