@@ -65,7 +65,10 @@ Login user given valid credentials
 **Variables**:  
 >data:  
 ```json
-{"email": email,"password": password}
+{
+    "email": "the email",
+    "password": "the password"
+}
 ```
 
 **Returns:**  
