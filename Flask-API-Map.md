@@ -50,8 +50,7 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 Sign user up with given credentials
   
 **Methods**:  POST  
-**Variables**:
- 
+**Variables**:  
 >"data":  
 ```json
 {
