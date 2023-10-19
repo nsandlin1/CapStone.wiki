@@ -60,6 +60,25 @@ Sign user up with given credentials
 }
 ```
 
+**Returns**
+
+>On Success:
+
+```
+{
+    "signed-up": true
+}
+```
+
+>On Fail:
+
+```json
+{
+    'signed-up': false, 
+    'Error': 'Account with that Email Already Exists'
+}
+```
+
 ### /api/user/login
 Login user given valid credentials
 
