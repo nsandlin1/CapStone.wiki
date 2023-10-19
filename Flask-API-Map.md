@@ -59,15 +59,15 @@ Login user given valid credentials
 >On Success:  
 ```json
 {
-    'login': bool, 
-    'user': {
-        'email': email,
-        'username': username,
-        'firstname': first_name,
-        'lastname': last_name,
-        'role': role
+    "login": bool, 
+    "user": {
+        "email": email,
+        "username": username,
+        "firstname": first_name,
+        "lastname": last_name,
+        "role": role
     },
-    'access_token': access_token
+    "access_token": access_token
 }
 ```
 
