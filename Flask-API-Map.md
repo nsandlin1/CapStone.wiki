@@ -51,12 +51,11 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 ### /api/user/login
 Login user given valid credentials  
 **Methods**: POST  
-**Variables**: 
-```json
-{
-    "data": "json string with username and password"
-}
-```
+**Variables**:  
+>"data": "json string with username and password"
+
+**Returns:**  
+>On Success:
 
 
 ### /api/user/logout
