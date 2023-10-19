@@ -75,7 +75,7 @@ Login user given valid credentials
 >On Success:  
 ```json
 {
-    "login": True, 
+    "login": true, 
     "user": {
         "email": "the email",
         "username": "the username",
@@ -89,7 +89,7 @@ Login user given valid credentials
 >On Fail:  
 ```json
 {
-    "login": False, 
+    "login": false, 
     "Error": "Invalid Credentials"
 }
 ```
