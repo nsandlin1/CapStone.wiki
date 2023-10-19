@@ -45,6 +45,9 @@ query classes by id, name, teacher, or all.
     {
     
     },
+    {
+    }
+    ...
 ]
 ```
 
