@@ -16,5 +16,41 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 
 ### /api/classes/get_student_quizzes
 
+### /api/classes/get_quiz_questions
 
+### /api/classes/submit_quiz
+
+### /api/classes/get_assigned_quizzes
+
+### /api/classes/update_quiz_assignments
+
+# /api/congress
+
+### /api/congress/members
+
+### /api/congress/member_image
+
+### /api/congress/get_bills
+
+### /api/congress/state_members
+
+### /api/congress/majority_senate
+
+### /api/congress/majority
+
+# /api/news_and_elections
+
+### /api/news_and_elections/news_general
+
+### /api/news_and_elections/elections
+
+# /api/user
+
+### /api/user/sign-up
+
+### /api/user/login
+
+### /api/user/logout
+
+### /api/user/profile
 
