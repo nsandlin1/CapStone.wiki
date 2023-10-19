@@ -2,12 +2,6 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 
 # /classes
 
-/things
-
-/congress
-
-    /news_and_elections
-
-    /user
+### /api/classes/
 
 
