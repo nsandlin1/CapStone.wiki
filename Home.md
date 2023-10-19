@@ -1,1 +1,1 @@
-Welcome to the CapStone wiki!
+Welcome to the AWARE wiki!
