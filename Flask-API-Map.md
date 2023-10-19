@@ -53,6 +53,8 @@ Login user given valid credentials
 Methods: POST  
 Variables: 
 >data: json string with username and password  
+Returns:  
+
 
 
 ### /api/user/logout
