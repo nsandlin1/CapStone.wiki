@@ -57,7 +57,7 @@ Login user given valid credentials
 
 **Returns:**  
 >On Success:  
-```json
+```
 {
     "login": bool, 
     "user": {
