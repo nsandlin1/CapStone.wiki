@@ -56,7 +56,20 @@ Login user given valid credentials
 >"data": "json string with username and password"
 
 **Returns:**  
->On Success:
+>On Success:  
+```json
+{
+    'login': True, 
+    'user': {
+        'email': stored_user.email,
+        'username': stored_user.username,
+        'firstname': stored_user.first_name,
+        'lastname': stored_user.last_name,
+        'role': stored_user.role
+    },
+    'access_token': access_token
+}
+```
 
 
 ### /api/user/logout
