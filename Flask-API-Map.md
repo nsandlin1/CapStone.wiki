@@ -69,7 +69,7 @@ Login user given valid credentials
     },
     "access_token": access_token
 }
-```
+```  
 >On Fail:  
 ```
     {
