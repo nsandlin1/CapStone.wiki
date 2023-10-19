@@ -63,7 +63,31 @@ query classes by id, name, teacher, or all.
 ```
 
 ### /api/classes/create_ballot
+insert new ballot object into database
 
+**Methods**:  GET  
+**Variables**:  
+>"classid": the class id
+>"electionName": the name of the election
+>"selectedForms": the forms associated with the ballot
+
+**Returns:**  
+>On Success:
+
+```json
+{
+    "ballot(s)-added": true
+}
+```
+
+>On Failure:
+
+```json
+{
+    "ballot(s)-added": false, 
+    "Error": "Ballot with that Name Already Exists"
+}
+```
 ### /api/classes/get_ballot
 
 ### /api/classes/create_quiz
