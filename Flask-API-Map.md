@@ -73,21 +73,21 @@ Login user given valid credentials
 
 **Returns:**  
 >On Success:  
-```
+```json
 {
     "login": True, 
     "user": {
-        "email": email,
-        "username": username,
-        "firstname": first_name,
-        "lastname": last_name,
-        "role": role
+        "email": "the email",
+        "username": "the username",
+        "firstname": "the first name",
+        "lastname": "the last name",
+        "role": "the role"
     },
-    "access_token": access_token
+    "access_token": "the access token"
 }
 ```  
 >On Fail:  
-```
+```json
 {
     "login": False, 
     "Error": "Invalid Credentials"
