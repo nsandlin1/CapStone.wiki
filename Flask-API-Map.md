@@ -234,6 +234,49 @@ submit a quiz on behalf of student
 ```
 
 ### /api/classes/get_assigned_quizzes
+get a list of all quizzes created by a teacher
+
+**Methods**: GET  
+**Variables**:  
+>"email": the email of the teacher
+
+**Returns**:
+```json
+[
+    {
+        "listOfClasses": [
+            {
+                "classId": 1,
+                "classTitle": "AP Civics 1",
+                "selected": false
+            },
+        {
+            "classId": 2,
+            "classTitle": "AP Civics 2",
+            "selected": true
+        }
+    ],
+    "quizId": 2,
+    "title": "Quiz 1"
+    },
+    {
+        "listOfClasses": [
+            {
+                "classId": 1,
+                "classTitle": "AP Civics 1",
+                "selected": false
+            },
+            {
+                "classId": 2,
+                "classTitle": "AP Civics 3",
+                "selected": true
+            }
+        ],
+        "quizId": 3,
+        "title": "Quiz 2"
+    }
+]
+```
 
 ### /api/classes/update_quiz_assignments
 
@@ -340,4 +383,4 @@ Login user given valid credentials
 Delete JWT cookies for the current user.
 
 ### /api/user/profile
-Return information regarding the current user. Unemplemented.
+Return information regarding the current user. Unimplemented.
