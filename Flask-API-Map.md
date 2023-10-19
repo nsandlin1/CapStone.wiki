@@ -52,7 +52,7 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 Login user given valid credentials  
 Methods: POST  
 Variables: 
->data: json string with username and password
+>data: json string with username and password  
 Returns:
 >On success:
 >>```
