@@ -86,7 +86,7 @@ Sign user up with given credentials
 **Methods**:  POST  
 **Variables**:
 
->"data":  
+>data:  
 ```json
 {
     "email": "var: email",
