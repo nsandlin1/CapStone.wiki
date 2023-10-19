@@ -77,13 +77,13 @@ Login user given valid credentials
 {
     "login": true, 
     "user": {
-        "email": "the email",
-        "username": "the username",
-        "firstname": "the first name",
-        "lastname": "the last name",
-        "role": "the role"
+        "email": "var: email",
+        "username": "var: username",
+        "firstname": "var: first name",
+        "lastname": "var: last name",
+        "role": "var: role"
     },
-    "access_token": "the access token"
+    "access_token": "{var}: ${access token}"
 }
 ```  
 >On Fail:  
