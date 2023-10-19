@@ -41,9 +41,11 @@ query classes by id, name, teacher, or all.
 
 **Returns:**  
 ```json
-{
+[
+    {
     
-}
+    },
+]
 ```
 
 ### /api/classes/create_ballot
