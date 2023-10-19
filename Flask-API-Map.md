@@ -70,7 +70,7 @@ Returns:
   }
   ```
 >On Failure:
->>```{'login': False, 'Error': 'Invalid Credentials'}```
+>```{'login': False, 'Error': 'Invalid Credentials'}```
 
 
 ### /api/user/logout
