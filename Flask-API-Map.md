@@ -43,11 +43,21 @@ query classes by id, name, teacher, or all.
 ```json
 [
     {
-    
+        "class_code": "var: first class code",
+        "end_time": "var: first end time",
+        "id": "var: first class id (int)",
+        "name": "var: first class name",
+        "start_time": "var: first class start time",
+        "teacher": "var: first teacher email"
     },
     {
-    }
-    ...
+        "class_code": "var: second class code",
+        "end_time": "var: second end time",
+        "id": "var: second class id (int)",
+        "name": "var: second class name",
+        "start_time": "var: second class start time",
+        "teacher": "var: second teacher email"
+    },
 ]
 ```
 
