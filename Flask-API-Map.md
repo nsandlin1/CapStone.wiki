@@ -123,7 +123,7 @@ insert new quiz object into database
 >"email": the email of the associated teacher  
 >"due_date": the due date for the quiz   
 
-**Returns:**  
+**Returns**:  
 >On Success:
 
 ```json
@@ -140,10 +140,18 @@ insert new quiz object into database
     "Error": "insufficient variables"
 }
 ```
+
 ### /api/classes/get_quiz
+IDK what is going on with this
 
 ### /api/classes/get_student_quizzes
+Get quizzes available for student.
 
+**Methods**: GET  
+**Variables**:  
+>"email": the email of the student  
+
+**Returns**:
 ### /api/classes/get_quiz_questions
 
 ### /api/classes/submit_quiz
