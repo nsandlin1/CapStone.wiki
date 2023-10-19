@@ -49,11 +49,18 @@ All API endpoints are prefixed by "/api". API endpoints are further partitioned 
 ### /api/user/sign-up
 
 ### /api/user/login
+Login user given valid credentials
+Methods: POST
+Variables: 
+>data: json string with username and password
+Returns:
+>On success:
+>>
+>On Failure
+>>```{'login': False, 'Error': 'Invalid Credentials'}```
 
 ### /api/user/logout
-
 Delete JWT cookies for the current user.
 
 ### /api/user/profile
-
 Return information regarding the current user. Unemplemented.
