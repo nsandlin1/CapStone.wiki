@@ -11,6 +11,8 @@ insert new class object into database
 >"teacher": the teacher's email address  
 >"start_time": class start time  
 >"end_time": class end time  
+**Returns:**  
+
 
 ### /api/classes/get_class
 
