@@ -40,6 +40,13 @@ query classes by id, name, or teacher
 >"name": the class name  
 >"teacher": the teacher of the class  
 
+**Returns:**  
+```json
+{
+    
+}
+```
+
 ### /api/classes/create_ballot
 
 ### /api/classes/get_ballot
