@@ -67,9 +67,9 @@ insert new ballot object into database
 
 **Methods**:  GET  
 **Variables**:  
->"classid": the class id
->"electionName": the name of the election
->"selectedForms": the forms associated with the ballot
+>"classid": the class id  
+>"electionName": the name of the election  
+>"selectedForms": the forms associated with the ballot  
 
 **Returns:**  
 >On Success:
