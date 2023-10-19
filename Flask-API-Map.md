@@ -179,6 +179,43 @@ Get quizzes available for student.
 }
 ```
 ### /api/classes/get_quiz_questions
+Returns the questions associated with a quiz.
+
+**Methods**: GET  
+**Variables**:  
+>"quizId": the id of the quiz 
+
+**Returns**:  
+>On Success:
+
+```json
+[
+    {
+        "choices": [
+            {
+                "letter": "A",
+                "text": "A land of ecstasy."
+            },
+            {
+                "letter": "B",
+                "text": "A land of torment."
+            },
+            {
+                "letter": "C",
+                "text": "Both."
+            }
+        ],
+        "question_id": 7,
+        "question_type": "MC",
+        "text": "What is the great beyond?"
+    },
+    {
+        "question_id": 8,
+        "question_type": "TF",
+        "text": "I am you."
+    }
+]
+```
 
 ### /api/classes/submit_quiz
 
