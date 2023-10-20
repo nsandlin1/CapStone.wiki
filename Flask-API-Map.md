@@ -306,38 +306,40 @@ Return a list of federal congressional members
 >On Fetch:
 
 ```json
-{
-    "branch": "house",
-    "contact_form": null,
-    "dob": "1946-05-27",
-    "facebook": "CongresswomanAdams",
-    "first_name": "Alma",
-    "id": "A000370",
-    "last_name": "Adams",
-    "middle_name": null,
-    "party": "D",
-    "phone": "202-225-1510",
-    "state": "NC",
-    "twitter": "RepAdams",
-    "website": "https://adams.house.gov",
-    "youtube": null
-},
-{
-    "branch": "house",
-    "contact_form": null,
-    "dob": "1965-07-22",
-    "facebook": "RobertAderholt",
-    "first_name": "Robert",
-    "id": "A000055",
-    "last_name": "Aderholt",
-    "middle_name": "B.",
-    "party": "R",
-    "phone": "202-225-4876",
-    "state": "AL",
-    "twitter": "Robert_Aderholt",
-    "website": "https://aderholt.house.gov",
-    "youtube": "RobertAderholt"
-}
+[
+    {
+        "branch": "house",
+        "contact_form": null,
+        "dob": "1946-05-27",
+        "facebook": "CongresswomanAdams",
+        "first_name": "Alma",
+        "id": "A000370",
+        "last_name": "Adams",
+        "middle_name": null,
+        "party": "D",
+        "phone": "202-225-1510",
+        "state": "NC",
+        "twitter": "RepAdams",
+        "website": "https://adams.house.gov",
+        "youtube": null
+    },
+    {
+        "branch": "house",
+        "contact_form": null,
+        "dob": "1965-07-22",
+        "facebook": "RobertAderholt",
+        "first_name": "Robert",
+        "id": "A000055",
+        "last_name": "Aderholt",
+        "middle_name": "B.",
+        "party": "R",
+        "phone": "202-225-4876",
+        "state": "AL",
+        "twitter": "Robert_Aderholt",
+        "website": "https://aderholt.house.gov",
+        "youtube": "RobertAderholt"
+    }
+]
 ```
 
 ### /api/congress/member_image
