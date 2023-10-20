@@ -402,7 +402,28 @@ Return a list of state congress members
 >On Fetch:
 
 ```json
-
+[
+    {
+        "branch": "Senate",
+        "district": 10,
+        "id": "ocd-person/84d43460-8578-4b85-b2ee-7f6849e270d8",
+        "image_url": "https://www.legislature.state.al.us/pdf/senate/members/Jones_10.png",
+        "name": "Andrew Jones",
+        "openstates_url": "https://openstates.org/person/andrew-jones-42dxpCu7ZGZ8nizXhcy3rM/",
+        "party": "Republican",
+        "state": "AL"
+    },
+    {
+        "branch": "Senate",
+        "district": 14,
+        "id": "ocd-person/15ebe01e-1447-4bdb-8dfb-e9d5948b872d",
+        "image_url": "https://www.legislature.state.al.us/pdf/senate/members/Weaver_14.png",
+        "name": "April Weaver",
+        "openstates_url": "https://openstates.org/person/april-weaver-fMdK4Bm5Dr84tOXsTCOr7/",
+        "party": "Republican",
+        "state": "AL"
+    }
+]
 ```
 
 ### /api/congress/majority_senate
