@@ -294,6 +294,21 @@ update quiz assignments
 # /api/congress
 
 ### /api/congress/members
+Return a list of federal congressional members
+
+**Methods**: GET  
+**Variables**:  
+>"branch": the branch (house or senate) for which to fetch
+>"update": if True, update the database
+
+**Returns**:  
+>On Update: The number of new congressional members added to the database.
+
+>On Fetch:
+
+```json
+
+```
 
 ### /api/congress/member_image
 
