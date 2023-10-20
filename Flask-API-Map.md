@@ -349,7 +349,10 @@ Return a federal congressional members' portrait
 
 **Returns**:  
 ```json
-
+{
+    "id": "A000370",
+    "image_url": "https://www.congress.gov/img/member/a000370_200.jpg"
+}
 ```
 
 ### /api/congress/get_bills
