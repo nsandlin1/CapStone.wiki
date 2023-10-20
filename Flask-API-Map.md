@@ -303,7 +303,6 @@ Return a list of federal congressional members
 
 **Returns**:  
 >On Update: The number of new congressional members added to the database.
-
 >On Fetch:
 
 ```json
