@@ -310,7 +310,7 @@ Return a list of federal congressional members
 ```
 
 ### /api/congress/member_image
-Return a list of federal congressional members' portraits
+Return a federal congressional members' portrait
 
 **Methods**: GET  
 **Variables**:  
