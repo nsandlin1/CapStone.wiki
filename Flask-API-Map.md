@@ -399,8 +399,7 @@ Return a list of state congress members
 
 **Returns**:  
 >On Update: The number of new state congressional members added to the database.  
->On Fetch:
-
+>On Fetch:  
 ```json
 [
     {
