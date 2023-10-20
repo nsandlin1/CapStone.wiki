@@ -310,10 +310,47 @@ Return a list of federal congressional members
 ```
 
 ### /api/congress/member_image
+Return a list of federal congressional members' portraits
+
+**Methods**: GET  
+**Variables**:  
+>"id": the id of the senator for which to fetch a portrait
+
+**Returns**:  
+```json
+
+```
 
 ### /api/congress/get_bills
+Return a list of bills on the floor
+
+**Methods**: GET  
+**Variables**:  
+>"update": if True, update the database
+
+**Returns**:  
+>On Update: The number of new bills added to the database.  
+>On Fetch:  
+```json
+
+```
 
 ### /api/congress/state_members
+Return a list of state congress members
+
+**Methods**: GET  
+**Variables**:  
+>"state": the state for which to fetch congress members
+>"branch": the branch (house or senate) for which to fetch
+>"update": if True, update the database
+
+**Returns**:  
+>On Update: The number of new state congressional members added to the database.  
+>On Fetch:
+
+```json
+
+```
 
 ### /api/congress/majority_senate
 
