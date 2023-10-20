@@ -1,4 +1,4 @@
-All API endpoints are prefixed by "/api". API endpoints are further partitioned into relevant blueprints indicated by their path's second-level.
+All API endpoints are prefixed by "/api". API endpoints are further partitioned into relevant blueprints indicated by their path's second-level. Return examples given for specific queries are shortened or abstracted.
 
 # /api/classes
 
