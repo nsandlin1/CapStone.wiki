@@ -368,7 +368,24 @@ Return a list of bills on the floor
 >On Update: The number of new bills added to the database.  
 >On Fetch:  
 ```json
-
+[
+    {
+        "content_url": "https://www.congress.gov/118/bills/sres416/BILLS-118sres416ats.htm",
+        "number": 416,
+        "summary_long": "Danielger, a former employee of the Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Sullivan, except concerning which a privilege should be asserted. The Senate Legal Counsel is authorized to represent him and any current or former officer or employee of the Secretary's office in connection with the production of evidence authorized in this resolution. (Sec. 2) Prohibits: (1) the privileges of the Senate and of the Standing Rules of the Senate with respect to any subpoena, order, or request for evidence relating to their responsibilities; (2) the privileges of the Senate and of the Standing Rules of the Senate with respect to any subpoena, order, or request for evidence relating to their responsibilities; or (3) any evidence under the control or possession of the Senate, by the judicial or administrative process, from being taken from such control or possession but by permission of the Senate...",
+        "summary_med": "Danielger, a former employee of the Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Sullivan, except concerning which a privilege should be asserted. The Senate Legal Counsel is authorized to represent Mr. Danielger, and any current or former officer or employee of the Secretary's office, in connection with the production of evidence authorized in this resolution...",
+        "summary_short": "Danielger, a former employee of the Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Sullivan, except concerning which a privilege should be asserted. The Senate Legal Counsel is authorized to represent",
+        "title": "A resolution to authorize testimony and representation in United States v. Sullivan."
+    },
+    {
+        "content_url": "https://www.congress.gov/118/bills/sres415/BILLS-118sres415ats.htm",
+        "number": 415,
+        "summary_long": "Danielger, a former employee of the Senate Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Samsel, except concerning matters for which a privilege should be asserted. The Senate Legal Counsel is authorized to represent Danielger, and any current or former employee of the Secretary's office or the officer or employee of the Secretary's office, in connection with the production of evidence authorized in this resolution. The Senate Standing Rules of the Senate may direct its counsel to represent current and former employees of the Senate with respect to any subpoena, order, or request for evidence relating to their official responsibilities. no evidence under the control or in the possession of the Senate may be taken from such control or possession but by permission of the Senate. and when it appears that evidence under the control or in the possession of the Senate may promote the administration of justice, the Senate will take such action as will promote the ends of justice consistent with the privileges of the Senate...",
+        "summary_med": "Danielger, a former employee of the Senate Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Samsel, except concerning matters for which a privilege should be asserted. The Senate Legal Counsel is authorized to represent Danielger, and any current or former employee of the Secretary's office or the officer or employee of the Secretary's office, in connection with the production of evidence authorized in this resolution...",
+    "summary_short": "Danielger, a former employee of the Senate Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Samsel, except concerning matters for which a privilege should be asserted. The Senate Legal Counsel",
+        "title": "A resolution to authorize testimony and representation in United States v. Samsel."
+    }
+]
 ```
 
 ### /api/congress/state_members
