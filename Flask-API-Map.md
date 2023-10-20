@@ -340,7 +340,7 @@ Return a list of state congress members
 
 **Methods**: GET  
 **Variables**:  
->"state": the state for which to fetch congress members
+>"state": the state for which to fetch congress members  
 >"branch": the branch (house or senate) for which to fetch
 >"update": if True, update the database
 
