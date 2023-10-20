@@ -279,7 +279,18 @@ get a list of all quizzes created by a teacher
 ```
 
 ### /api/classes/update_quiz_assignments
+update quiz assignments
 
+**Methods**: GET  
+**Variables**:  
+>"data": jsonified list of classes
+
+**Returns**:  
+```json
+{
+    "success": "Changes successfully saved."
+}
+```
 # /api/congress
 
 ### /api/congress/members
