@@ -302,7 +302,7 @@ Return a list of federal congressional members
 >"update": if True, update the database
 
 **Returns**:  
->On Update: The number of new congressional members added to the database.
+>On Update: The number of new congressional members added to the database.  
 >On Fetch:
 
 ```json
