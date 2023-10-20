@@ -298,7 +298,7 @@ Return a list of federal congressional members
 
 **Methods**: GET  
 **Variables**:  
->"branch": the branch (house or senate) for which to fetch
+>"branch": the branch (house or senate) for which to fetch  
 >"update": if True, update the database
 
 **Returns**:  
