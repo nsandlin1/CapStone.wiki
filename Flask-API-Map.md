@@ -162,7 +162,7 @@ Get quizzes available for student.
         "quizId": 1,
         "title": "Quiz 1"
     },
-    }
+    {
         "due_date": null,
         "grade": null,
         "quizId": 2,
