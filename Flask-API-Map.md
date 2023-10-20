@@ -378,13 +378,13 @@ Return a list of bills on the floor
         "title": "A resolution to authorize testimony and representation in United States v. Sullivan."
     },
     {
-        "content_url": "https://www.congress.gov/118/bills/sres415/BILLS-118sres415ats.htm",
-        "number": 415,
-        "summary_long": "Danielger, a former employee of the Senate Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Samsel, except concerning matters for which a privilege should be asserted. The Senate Legal Counsel is authorized to represent Danielger, and any current or former employee of the Secretary's office or the officer or employee of the Secretary's office, in connection with the production of evidence authorized in this resolution. The Senate Standing Rules of the Senate may direct its counsel to represent current and former employees of the Senate with respect to any subpoena, order, or request for evidence relating to their official responsibilities. no evidence under the control or in the possession of the Senate may be taken from such control or possession but by permission of the Senate. and when it appears that evidence under the control or in the possession of the Senate may promote the administration of justice, the Senate will take such action as will promote the ends of justice consistent with the privileges of the Senate...",
-        "summary_med": "Danielger, a former employee of the Senate Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Samsel, except concerning matters for which a privilege should be asserted. The Senate Legal Counsel is authorized to represent Danielger, and any current or former employee of the Secretary's office or the officer or employee of the Secretary's office, in connection with the production of evidence authorized in this resolution...",  
-        "summary_short": "Danielger, a former employee of the Senate Office of the Secretary of the Senate, is authorized to provide testimony in the case of United States v. Samsel, except concerning matters for which a privilege should be asserted. The Senate Legal Counsel",
-        "title": "A resolution to authorize testimony and representation in United States v. Samsel."
-    }
+        "content_url": "https://www.congress.gov/118/bills/sres414/BILLS-118sres414ats.htm",
+        "number": 414,
+        "summary_long": ". (Sec. 1) This bill has not been amended since it was reported to the Senate on July 19, 2018. (Sec. 2) The bill has not been amended since it was reported to the Senate on July 19, 2018. (Sec. 3) The summary of that version is repeated here. (Sec. 4) This bill has not been amended since it was reported to the Senate on September 25, 2018. (Sec. 5) The bill has not been amended since it was reported to the Senate on September 25, 2018. (Sec. 6) This bill has not been amended since it was reported to the Senate on September 25, 2018. (Sec. 7) This bill has not been amended since it was reported to the Senate on September 25, 2018. (Sec. 8) The bill has not been amended since it was reported to the Senate on September 25, 2018. (Sec. 9) This bill has not been amended since it was reported to the Senate on September 25, 2018...",
+        "summary_med": ". (Sec. 1) This bill has not been amended since it was reported to the Senate on July 19, 2018. (Sec. 2) The bill has not been amended since it was reported to the Senate on July 19, 2018. (Sec. 3) The summary of that version is repeated here. (Sec. 4) This bill has not been amended since it was reported to the Senate on June 2, 2018...",
+        "summary_short": ". (Sec. 1) This bill has not been amended since it was reported to the Senate on July 19, 2018. (Sec. 2) The bill has not been amended since it was reported to the Senate on July 19, 2018. (Sec. 3)",
+        "title": "A resolution designating October 8, 2023, as \"National Hydrogen and Fuel Cell Day\"."
+    },
 ]
 ```
 
