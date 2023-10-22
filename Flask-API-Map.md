@@ -433,7 +433,40 @@ Return a list of state congress members
 
 ### /api/news_and_elections/news_general
 
+Returns a list of news articles with titles, abstracts, dates, and images for each article
+
+**Methods**: GET  
+**Variables**:  
+>"update": if True, update database
+
+**Returns**:  
+```json
+{
+    "title": "Hamas and Israeli troops clash in Gaza ahead of war’s ‘next stage’",
+    "abstract": "https://www.congress.gov/img/member/a000370_200.jpg",
+    "published_date": "10-22-2023, 4:21 PM",
+    "url": "https://www.cnn.com/2023/10/22/middleeast/israel-gaza-hamas-war-sunday-intl-hnk/index.html",
+    "company": "CNN",
+    "imgUrl": "https://media.cnn.com/api/v1/images/stellar/prod/231022111710-01-israel-troops-gaza-border-1022.jpg?q=w_1110,c_fill/f_webp"
+}
+```
+
 ### /api/news_and_elections/elections
+
+Returns a list of upcoming elections, names, and dates from the Google Voter Information Project API
+
+**Methods**: GET  
+**Variables**:  
+>"update": if True, update database
+
+**Returns**:  
+```json
+{
+    "id": "1001",
+    "name": "Louisiana Gubernatorial Election",
+    "electionDay": "2023-10-14"
+}
+```
 
 # /api/user
 
