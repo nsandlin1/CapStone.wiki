@@ -21,7 +21,7 @@ Model parameters are passed into our HuggingFace API query to influence the mode
 > For this particular model, the generation will be between **50 and 100 words**.
 >
 ### Large Summary: 
-`min_length: 75, max_length: 150
+`min_length: 175, max_length: 275
 `
 > For this particular model, the generation will be between **125 and 200 words**.
 >
@@ -32,9 +32,8 @@ Model parameters are passed into our HuggingFace API query to influence the mode
 >
 
 ## Call the Model
-Note: You will need a HuggingFace API key to use the free Inference API. To avoid creating a key, use the transformers library instead.  
+Note: You will need a HuggingFace API key to use the free Inference API.
 * [HuggingFace Inference API docs](https://huggingface.co/docs/api-inference/index)  
-* [HuggingFace Transformers docs](https://huggingface.co/docs/transformers/index)
 
 ### ... Using HuggingFace Inference API in Python
 ```
@@ -73,10 +72,7 @@ query({"inputs": input}).then((response) => {
 	console.log(JSON.stringify(response));
 });
 ```
-### ... Using HuggingFace's Transformers Library in Python  
-```
-$$ pip install transformers # don't run in python
-```
+
 ## Try it Yourself!
 
 ## Finetune the Model
