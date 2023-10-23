@@ -23,7 +23,7 @@ Model parameters are passed into our HuggingFace API query to influence the mode
 ### Large Summary: 
 `min_length: 175, max_length: 275
 `
-> For this particular model, the generation will be between **125 and 200 words**.
+> For this particular model, the generation will be between **100 and 200 words**.
 >
 `top_k: 4, penalty_alpha: 0.6
 `
@@ -74,5 +74,3 @@ query({"inputs": input}).then((response) => {
 ```
 
 ## Try it Yourself!
-
-## Finetune the Model
