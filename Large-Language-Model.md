@@ -73,6 +73,7 @@ query({"inputs": input}).then((response) => {
 });
 ```
 
-## Try it Yourself!
-Try sending your own text to the base model, with no pre/post-processing.  
-[Demo LLM Link](https://lukemoore11-google-pegasus-billsum.hf.space)
+## Try it Yourself!  
+  
+Try sending your own text to the base model, with no pre/post-processing (Ctrl+Click the link below):  
+**[Demo LLM Link](https://lukemoore11-google-pegasus-billsum.hf.space)**
