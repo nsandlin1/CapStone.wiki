@@ -1,6 +1,6 @@
 Welcome to the AWARE wiki!
 
-Here you will find all of the information you need regarding navigation through, and extension of, our web application.
+Here you will find all of the information you need regarding use and extension of our web application.
 
 For information on how to use AWARE, see [[Tour|https://github.com/nsandlin1/CapStone/wiki/1.-Tour]].  
 For a page-by-page breakdown, see [[Page Breakdowns|https://github.com/nsandlin1/CapStone/wiki/2.-Page-Breakdowns]].  
