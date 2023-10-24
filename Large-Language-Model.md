@@ -75,5 +75,6 @@ query({"inputs": input}).then((response) => {
 
 ## Try it Yourself!  
   
-Try sending your own text to the base model, with no pre/post-processing (Ctrl+Click the link below):  
-**[Demo LLM Link](https://lukemoore11-google-pegasus-billsum.hf.space)**
+To try sending **custom prompts** to the **base model**, Ctrl+Click **[here](https://lukemoore11-google-pegasus-billsum.hf.space)**
+> Note: There is no preprocessing or postprocessing implemented on this **base model**.
+>
